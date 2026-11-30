@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f5fbf">
+<title>CSE Mock Exam – Professional Level</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="row1">
+    <h1>CSE Mock Exam <span>Professional</span></h1>
+    <p id="progress">0 / 150</p>
+  </div>
+  <div class="bar"><i id="barFill"></i></div>
+</header>
+
+<main id="list"></main>
+
+<footer class="dock">
+  <button id="navBtn" class="ghost">☰ Questions</button>
+  <button id="submitBtn">Submit &amp; Check</button>
+</footer>
+
+<div id="sheet" class="overlay hidden">
+  <div class="panel">
+    <div class="panel-head">
+      <h2>Questions</h2>
+      <button id="sheetClose" class="ghost small">Close</button>
+    </div>
+    <p class="hint"><span class="dot done"></span> answered &nbsp; <span class="dot"></span> not yet</p>
+    <div id="navGrid"></div>
+    <div class="panel-actions">
+      <button id="firstBlank" class="ghost">Go to first unanswered</button>
+      <button id="resetBtn" class="ghost danger">Reset all answers</button>
+    </div>
+  </div>
+</div>
+
+<div id="modal" class="overlay hidden">
+  <div class="panel">
+    <h2 id="verdict"></h2>
+    <p id="scoreText"></p>
+    <p id="percentText"></p>
+    <p class="hint">Passing rate: 80% (120 out of 150)</p>
+    <h3>Review (wrong / blank)</h3>
+    <div id="review"></div>
+    <div class="panel-actions">
+      <button id="closeBtn" class="ghost">Review answers</button>
+      <button id="retakeBtn">Retake</button>
+    </div>
+  </div>
+</div>
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
